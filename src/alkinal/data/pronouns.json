@@ -1,0 +1,20 @@
+{
+  "continuous": {
+    "first_singular": ["miɗo", "ɗo"],
+    "second_singular": ["hiɗa", "ɗa"],
+    "third_singular": ["himo", "mo"],
+    "first_plural_inclusive": ["himen", "men"],
+    "first_plural_exclusive": ["hiɗen", "ɗen"],
+    "second_plural": ["hiɗon", "ɗon"],
+    "third_plural": ["hiɓe", "ɓe"]
+  },
+  "simple": {
+    "first_singular": "mi",
+    "second_singular": "a",
+    "third_singular": "o",
+    "first_plural_inclusive": "men",
+    "first_plural_exclusive": "en",
+    "second_plural": "on",
+    "third_plural": "ɓe"
+  }
+}

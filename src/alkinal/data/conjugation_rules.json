@@ -1,0 +1,144 @@
+{
+  "ugol": {
+    "present_habitual": {
+      "aff": "a",
+      "neg": "ataa",
+      "relative_aff": "ata",
+      "relative_neg": "ataa",
+      "pronoun_type": "continuous",
+      "description": "Présent habituel (j'écris habituellement)"
+    },
+    "present_accomplished": {
+      "aff": "i",
+      "neg": "ah",
+      "relative_aff": "i",
+      "relative_neg": "ah",
+      "pronoun_type": "continuous",
+      "description": "Présent accompli (je viens d'écrire)"
+    },
+    "present_progressive": {
+      "aff": "ude",
+      "neg": "ude",
+      "relative_aff": "ude",
+      "relative_neg": "ude",
+      "pronoun_type": "continuous",
+      "description": "Présent progressif (je suis en train d'écrire)"
+    },
+    "past_simple": {
+      "aff": "i",
+      "neg": "aani",
+      "relative_aff": "i",
+      "relative_neg": "aani",
+      "pronoun_type": "simple",
+      "description": "Passé simple (j'ai écrit)"
+    },
+    "past_continuous": {
+      "aff": "ude",
+      "neg": "ude",
+      "relative_aff": "ude",
+      "relative_neg": "ude",
+      "pronoun_type": "continuous",
+      "description": "Passé continu (j'étais en train d'écrire)",
+      "requires_hari": true
+    },
+    "past_perfect": {
+      "aff": "ii",
+      "neg": "aali",
+      "relative_aff": "ii",
+      "relative_neg": "aali",
+      "pronoun_type": "simple",
+      "description": "Plus-que-parfait (j'avais écrit)",
+      "requires_hari": true
+    },
+    "future_near": {
+      "aff": "ay",
+      "neg": "aataa",
+      "relative_aff": "ay",
+      "relative_neg": "aataa",
+      "pronoun_type": "simple",
+      "description": "Futur proche (je vais écrire)"
+    },
+    "future_simple": {
+      "aff": "oyay",
+      "neg": "oytaa",
+      "relative_aff": "oyta",
+      "relative_neg": "oytaa",
+      "pronoun_type": "simple",
+      "description": "Futur simple (j'écrirai)"
+    },
+    "future_continuous": {
+      "aff": "ude",
+      "neg": "ude",
+      "relative_aff": "ude",
+      "relative_neg": "ude",
+      "pronoun_type": "continuous",
+      "description": "Futur continu (je serai en train d'écrire)",
+      "requires_haray": true
+    },
+    "future_perfect": {
+      "aff": "oyii",
+      "neg": "oyaali",
+      "relative_aff": "oyii",
+      "relative_neg": "oyaali",
+      "pronoun_type": "simple",
+      "description": "Futur antérieur (j'aurai écrit)",
+      "requires_haray": true
+    },
+    "conditional_present": {
+      "aff": "ayno",
+      "neg": "ataano",
+      "relative_aff": "ayno",
+      "relative_neg": "ataano",
+      "pronoun_type": "simple",
+      "description": "Conditionnel présent (j'écrirais)"
+    },
+    "conditional_past": {
+      "aff": "oyayno",
+      "neg": "oytaano",
+      "relative_aff": "oyayno",
+      "relative_neg": "oytaano",
+      "pronoun_type": "simple",
+      "description": "Conditionnel passé (j'aurais écrit)"
+    },
+    "subjunctive": {
+      "aff": "u",
+      "neg": "u",
+      "relative_aff": "u",
+      "relative_neg": "u",
+      "pronoun_type": "simple",
+      "description": "Subjonctif (que j'écrive)"
+    },
+    "imperative": {
+      "aff": "",
+      "neg": "",
+      "relative_aff": "",
+      "relative_neg": "",
+      "pronoun_type": "none",
+      "description": "Impératif (écris!)"
+    }
+  },
+  "agol": {
+    "present_habitual": {
+      "aff": "oo",
+      "neg": "otaako",
+      "pronoun_type": "continuous",
+      "description": "Présent habituel (je me lave)"
+    }
+  },
+  "egol": {
+    "present_habitual": {
+      "aff": "ee",
+      "neg": "etaake",
+      "pronoun_type": "continuous",
+      "description": "Présent habituel (je suis aimé)"
+    }
+  },
+  "gol": {
+    "present_habitual": {
+      "aff": "a",
+      "neg": "ataa",
+      "pronoun_type": "continuous",
+      "description": "Présent habituel (je dis)"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+version: '3.8'
+
+services:
+  alkinal:
+    build: .
+    container_name: alkinal_api
+    ports:
+      - "8000:8000"
+    environment:
+      - DEBUG=False
+      - LOG_LEVEL=INFO
+    volumes:
+      - ./src:/app/src
+    restart: unless-stopped
+
+  alkinal_dev:
+    build: .
+    container_name: alkinal_dev
+    ports:
+      - "8001:8000"
+    environment:
+      - DEBUG=True
+      - LOG_LEVEL=DEBUG
+    volumes:
+      - ./src:/app/src
+      - ./tests:/app/tests
+    command: uvicorn src.alkinal.main:app --host 0.0.0.0 --port 8000 --reload

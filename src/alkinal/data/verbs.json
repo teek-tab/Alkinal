@@ -1,0 +1,171 @@
+{
+
+  "windugol": {
+
+    "base": "wind",
+
+    "type": "ugol",
+
+    "meaning": "écrire",
+
+    "regular": true
+
+  },
+
+  "jangugol": {
+
+    "base": "jang",
+
+    "type": "ugol", 
+
+    "meaning": "lire",
+
+    "regular": true
+
+  },
+
+  "yiyugol": {
+
+    "base": "yi'",
+
+    "type": "ugol",
+
+    "meaning": "voir",
+
+    "regular": true
+
+  },
+
+  "yiɗugol": {
+
+    "base": "yiɗ",
+
+    "type": "ugol",
+
+    "meaning": "aimer",
+
+    "regular": true
+
+  },
+
+  "haalugol": {
+
+    "base": "haal",
+
+    "type": "ugol",
+
+    "meaning": "parler",
+
+    "regular": true
+
+  },
+
+  "okkugol": {
+
+    "base": "hokk",
+
+    "type": "ugol",
+
+    "meaning": "donner",
+
+    "regular": true
+
+  },
+
+  "yahugol": {
+
+    "base": "yah",
+
+    "type": "ugol",
+
+    "meaning": "aller",
+
+    "regular": true
+
+  },
+
+  "artugol": {
+
+    "base": "art",
+
+    "type": "ugol",
+
+    "meaning": "revenir",
+
+    "regular": true
+
+  },
+
+  "lootagol": {
+
+    "base": "loot",
+
+    "type": "agol",
+
+    "meaning": "se laver",
+
+    "regular": true
+
+  },
+
+  "juulugol": {
+
+    "base": "juul",
+
+    "type": "ugol",
+
+    "meaning": "prier",
+
+    "regular": true
+
+  },
+
+  "faamegol": {
+
+    "base": "faam",
+
+    "type": "egol",
+
+    "meaning": "être compris",
+
+    "regular": true
+
+  },
+
+  "yi'egol": {
+
+    "base": "yi'",
+
+    "type": "egol",
+
+    "meaning": "être vu",
+
+    "regular": true
+
+  },
+
+  "addangol": {
+
+    "base": "addan",
+
+    "type": "gol",
+
+    "meaning": "apporter pour",
+
+    "regular": true
+
+  },
+
+  "memminirgol": {
+
+    "base": "memminir",
+
+    "type": "gol",
+
+    "meaning": "mélanger avec",
+
+    "regular": true
+
+  }
+
+}
